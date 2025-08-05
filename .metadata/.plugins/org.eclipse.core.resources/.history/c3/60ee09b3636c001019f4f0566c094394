@@ -1,0 +1,17 @@
+package com.coforge.training.springcore;
+
+/**
+* Author  :Vishal.1.Chauhan
+* Date    :Jul 29, 2025
+* Time    :3:35:49 PM
+* Project :spring-core
+*/
+
+public class PersonApp {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}

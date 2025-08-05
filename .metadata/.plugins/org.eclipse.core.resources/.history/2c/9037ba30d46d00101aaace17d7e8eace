@@ -1,0 +1,12 @@
+package com.coforge.training.springweb.model;
+
+/**
+* Author  :Vishal.1.Chauhan
+* Date    :Jul 31, 2025
+* Time    :11:33:07 AM
+* Project :spring-web
+*/
+
+public class Employee {
+
+}

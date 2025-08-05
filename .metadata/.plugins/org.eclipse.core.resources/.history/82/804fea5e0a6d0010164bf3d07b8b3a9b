@@ -1,0 +1,22 @@
+package com.coforge.training.springcore.config;
+
+import org.springframework.context.annotation.Bean;
+import org.springframework.context.annotation.Configuration;
+
+import com.coforge.training.springcore.model.Address1;
+
+/**
+* Author  :Vishal.1.Chauhan
+* Date    :Jul 30, 2025
+* Time    :11:27:47 AM
+* Project :spring-core
+*/
+
+@Configuration
+public class Employee1Config {
+	
+	@Bean
+	public Address1 address1() {
+		return new Address1("123 Main Street", "Spring Field");
+	}
+}

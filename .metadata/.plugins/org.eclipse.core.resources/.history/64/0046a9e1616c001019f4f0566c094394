@@ -1,0 +1,19 @@
+package com.coforge.training.springcore;
+
+/**
+* Author  :Vishal.1.Chauhan
+* Date    :Jul 29, 2025
+* Time    :3:21:55 PM
+* Project :spring-core
+*/
+/*
+ * Spring App to demonstrate DI using Setter Method with XMl Config
+ */
+public class StudentApp {
+
+	public static void main(String[] args) {
+		
+
+	}
+
+}

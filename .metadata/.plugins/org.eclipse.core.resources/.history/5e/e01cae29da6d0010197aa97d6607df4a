@@ -1,0 +1,17 @@
+<html>
+<body>
+<h2>Spring Web MVC Applications</h2>
+<hr color="blue">
+<br><br>
+
+<a href="vishal">Hello World</a>
+<br><br>
+<a href="noida">Coforge Training</a>
+<br><br>
+<a href="login">Login</a>
+<br><br>
+<a href="user">User Info</a> <!-- Invokes Controller -->
+<br><br>
+<a href="register">Register</a>
+</body>
+</html>

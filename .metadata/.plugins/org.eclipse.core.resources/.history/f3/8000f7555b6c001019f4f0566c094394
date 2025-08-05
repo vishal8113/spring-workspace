@@ -1,0 +1,14 @@
+package com.coforge.training.springcore;
+
+/**
+ * Spring Program to demonstrate Dependency Injection using Constructor
+ *
+ */
+ 
+public class EmployeeApp 
+{
+    public static void main( String[] args )
+    {
+        System.out.println( "Hello World!" );
+    }
+}

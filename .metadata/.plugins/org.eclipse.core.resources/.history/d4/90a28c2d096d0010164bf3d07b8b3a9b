@@ -1,0 +1,12 @@
+package com.coforge.training.springcore.model;
+
+/**
+* Author  :Vishal.1.Chauhan
+* Date    :Jul 30, 2025
+* Time    :11:19:38 AM
+* Project :spring-core
+*/
+
+public class Address1 {
+
+}

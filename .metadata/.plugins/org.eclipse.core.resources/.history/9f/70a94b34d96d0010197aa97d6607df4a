@@ -1,0 +1,15 @@
+package com.coforge.training.springweb.controller;
+
+import org.springframework.stereotype.Controller;
+
+/**
+* Author  :Vishal.1.Chauhan
+* Date    :Jul 31, 2025
+* Time    :12:09:09 PM
+* Project :spring-web
+*/
+
+@Controller
+public class ReservationController {
+
+}

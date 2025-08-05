@@ -1,0 +1,13 @@
+package com.coforge.training.springcore.model;
+
+/**
+* Author  :Vishal.1.Chauhan
+* Date    :Jul 29, 2025
+* Time    :3:18:29 PM
+* Project :spring-core
+*/
+
+//POJO class for setter Injection
+public class Student {
+
+}

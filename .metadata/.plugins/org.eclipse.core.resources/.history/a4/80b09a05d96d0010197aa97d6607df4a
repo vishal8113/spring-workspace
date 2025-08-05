@@ -1,0 +1,17 @@
+package com.coforge.training.springweb.model;
+
+/**
+* Author  :Vishal.1.Chauhan
+* Date    :Jul 31, 2025
+* Time    :12:08:22 PM
+* Project :spring-web
+*/
+
+public class Reservation {
+	private String firstName;  
+    private String lastName;  
+    private String Gender;  
+    private String[] Food;  
+    private String cityFrom;  
+    private String cityTo;
+}
